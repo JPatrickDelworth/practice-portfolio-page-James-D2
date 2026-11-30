@@ -1,0 +1,439 @@
+@import url(https://fonts.googleapis.com/css?family=Source+Code+Pro:400);
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bytesized&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Datatype:wght@100..900&family=Doto:wght@100..900&family=Geist+Pixel&family=Geo:ital@0;1&family=Handjet:wght,ELSH@100..900,2&family=Iceland&family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Jura:wght@300..700&family=Kelly+Slab&family=Kode+Mono:wght@400..700&family=Lilex:ital,wght@0,100..700;1,100..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Press+Start+2P&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Share+Tech+Mono&family=Sixtyfour&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&family=Tektur:wght@400..900&family=Tiny5&family=VT323&family=Workbench&display=swap');
+
+/*
+Fonts:
+    Soure Code Pro
+    Noto Serif
+    JetBrains Mono
+    Cascadia Mono
+    Intel One Mono
+    Lilex
+    Datatype
+    Kode Mono
+    Doto
+    Chivo Mono
+    VT323
+    Sixtyfour
+    Sometype Mono
+    Share Tech Mono
+    Workbench
+    Bytesized
+    Courier Prime
+    Tektur
+    Geo
+    Quantico
+    Iceland
+    Kelly Slab
+    Jura
+    Big Shoulders Inline
+    Press Start 2P
+    Geist Pixel
+    Tiny5
+    Handjet
+
+*/
+        
+
+
+
+body {
+    background: radial-gradient(#222922, #000500); 
+    color:#559952; 
+    font-family: 'Sixtyfour', sans-serif;
+    font-weight: 400;
+    text-align: center;
+    padding: 30px 0 0 30px;
+    
+}
+
+.section-head {
+    font-size: 45px;
+    margin: 0px;
+    margin-bottom: 30px;
+}
+
+caption {
+    padding-bottom: 5px;
+    font-size:30px;
+}
+
+p {
+    font-size: 25px;
+}
+
+caption {
+    padding: 0px;
+}
+
+th {
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 30px;
+    color:rgba(102, 255, 102, 0.722);
+}
+
+td {
+    font-size: 25px;
+}
+
+.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    font-size: 34px;
+}
+
+.word {
+    color: #fff;
+    font-size: 2.4em;
+    margin: auto;
+    text-shadow: 0 0 10px rgba(50, 150, 50, 0.5), 0 0 5px rgba(100, 255, 100, 0.5);
+}
+
+.word span {
+  display: inline-block;
+  transform: translateX(100%) scale(0.9);
+  transition: transform 25ms;
+}
+
+.word .done {
+  color: #6f6;
+  transform: translateX(0) scale(1);   
+}
+
+.img-size {
+    height: 50px;
+    width: 50px;
+    position: center;
+}
+
+.highlight-list {
+    padding: 15px 20px 15px;
+    border-radius: 5px;
+    margin-bottom: 1em;
+}
+
+textarea {
+    width: 1200px;
+    height: 200px;
+    font-size: 25px;
+}
+
+#name {
+    width: 700px;
+    height: 40px;
+    font-size: 25px;
+}
+
+#email {
+    width: 700px;
+    height: 40px;
+    font-size: 25px;
+}
+
+#input {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+
+}
+
+.input_row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+}
+
+#submit_button {
+    height: 15px;
+    width: 30px;
+
+}
+
+#terminal_submit {
+    display: flex;
+    border: none;
+    color:#559952;
+    background: none;
+    font-size: 35px;
+    font-family: inherit;
+    padding: 30px;
+}
+
+#terminal_submit:hover {
+    color:#6f6;
+    cursor:pointer;
+}
+
+#terminal_container {
+    display:flex;
+    justify-content: center;
+}
+
+
+.highlight-list {
+    
+    padding: 15px 20px 15px;
+    border-radius: 1px;
+    outline: 2px dashed;
+    outline-offset: -5px;
+    margin-bottom: 1em;
+    border: 2px dashed;
+    color: white;
+}
+
+.wrapper {
+    display: inline-flex;
+}
+
+.wrapper .icon_linkedin {
+    position: relative;
+    border-radius: 50%;
+    background: rgb(245, 222, 179, 0.05); 
+    padding: 15px;
+    margin: 10px;
+    width: 65px;
+    height: 65px;
+    font-size: 30px;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.wrapper .icon_github {
+    position: relative;
+    border-radius: 50%;
+    background: rgb(245, 222, 179, 0.05); 
+    padding: 15px;
+    margin: 10px;
+    width: 65px;
+    height: 65px;
+    font-size: 30px;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+#icon_hover{
+    display: flex;
+
+}
+
+#linkedin:hover {
+    color:#6f6;
+}
+
+#github:hover {
+    color:#6f6;
+}
+
+a:link, a:visited {
+    color:#559952;
+}
+
+/*
+.overlay {
+    background: linear-gradient(transparent 0%, rgba(10, 16, 10, .65) 50%);
+    background-size: 1000px 4px;
+    bottom: 0;
+    content: '';
+    width: 100%;
+    height: 100%;
+    left: 0;
+    position: fixed;
+    z-index: 1;
+    right: 0;
+    top: 0;
+    pointer-events: none;
+}
+*/
+
+.overlay::before {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0,0.25 ) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 2;
+    background-size: 100% 5px, 3px 100%;
+    pointer-events: none;
+}
+
+.overlay::after {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: rgba(18, 16, 16, 0.1);
+    opacity: 0;
+    z-index: 2;
+    pointer-events: none;
+    animation: flicker 0.15s infinite;
+
+}
+
+.text_area {
+    background: transparent;
+    color:#6f6;
+    border-radius: 1px;
+    border: solid 10px;
+    border-color:#40703e4e;
+    border-style: double dotted;
+    font-size: 25px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-family: inherit;
+}
+
+.label {
+    font-size: 35px;
+    padding: 10px;
+    color:#559952;
+}
+
+.label_combo {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    align-items: center;
+}
+
+#subtitle {
+    font-size: 40px;
+    margin: 15px;
+    color:#6f6;
+    display: flex;
+    flex-direction: row;
+}
+
+#subtitle-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+
+}
+
+#title {
+    font-size: 60px;
+    padding: 0px;
+    margin: 0px 
+}
+
+#title_container{
+    display: flex;
+    align-content: flex-start;
+}
+
+.left-align {
+    display:flex;
+    align-content: flex-start;
+
+}
+
+@keyframes flicker {
+    0% {
+        opacity: 0.27861;
+    }
+    5% {
+        opacity: 0.34769
+    }
+    10% {
+        opacity: 0.23604;
+    }
+    15% {
+        opacity: 0.90626;
+    }
+    20% {
+        opacity: 0.18128;
+    }
+    25% {
+        opacity: 0.83891;
+    }
+    30% {
+        opacity: 0.65583;
+    }
+    35% {
+        opacity: 0.67807;
+    }
+    40% {
+        opacity: 0.26559;
+    }
+    45% {
+        opacity: 0.84693;
+    }
+    50% {
+        opacity: 0.96019;
+    }
+    55% {
+        opacity: 0.08594;
+    }
+    60% {
+        opacity: 0.20313;
+    }
+    65% {
+        opacity: 0.71988;
+    }
+    70% {
+        opacity: 0.53455;
+    }
+    75% {
+        opacity: 0.37288;
+    }
+    80% {
+        opacity: 0.71428;
+    }
+    85% {
+        opacity: 0.70419;
+    }
+    90% {
+        opacity: 0.7003;
+    }
+    95% {
+        opacity: 0.36108;
+    }
+    100% {
+    opacity: 0.24387;
+    }
+}
+
+.loading-dec-container {
+    display:flex;
+    flex-flow: column wrap;
+    align-content: flex-start;
+}
+
+.loading-dec-container-2 {
+    display:flex;
+}
+
+.loading-dec {
+    padding: 0;
+    margin: 5px;
+}
+
+.load-text {
+    color:#6f6;
+}
